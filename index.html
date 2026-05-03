@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Color Earth ULTRA</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Download library -->
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h2>🌈 Color Earth ULTRA</h2>
+    <button onclick="toggleMode()">🌙</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Ultimate Gradient & Palette Tool</h1>
+    <p>Create • Customize • Download</p>
+</section>
+
+<!-- MAIN -->
+<div class="container">
+
+    <!-- COLORS -->
+    <div id="colors"></div>
+    <button onclick="addColor()">+ Add Color</button>
+
+    <!-- CONTROLS -->
+    <div class="controls">
+        Angle: <span id="angleVal">45</span>°
+        <input type="range" id="angle" min="0" max="360" value="45">
+
+        <select id="type">
+            <option value="linear">Linear</option>
+            <option value="radial">Radial</option>
+            <option value="conic">Conic</option>
+        </select>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+        <button onclick="generate()">Generate</button>
+        <button onclick="randomGradient()">Random</button>
+        <button onclick="copyCSS()">Copy CSS</button>
+        <button onclick="downloadImage()">Download</button>
+    </div>
+
+    <!-- IMAGE -->
+    <input type="file" id="imageUpload">
+
+    <!-- OUTPUT -->
+    <div id="output"></div>
+    <textarea id="code" readonly></textarea>
+
+    <!-- HISTORY -->
+    <h3>Saved Gradients</h3>
+    <div id="history"></div>
+
+    <!-- PALETTE -->
+    <h3>Palette Generator</h3>
+    <button onclick="generatePalette()">Generate Palette</button>
+    <div id="palette"></div>
+
+</div>
+
+<footer>
+    <p>© 2026 Color Earth ULTRA</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
